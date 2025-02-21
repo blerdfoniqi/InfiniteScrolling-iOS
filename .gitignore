@@ -1,0 +1,32 @@
+# Xcode
+DerivedData/
+build/
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# User-specific
+*.swp
+*.swo
+*.DS_Store
+
+# iOS / macOS app artifacts
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app
+
+# Playground files
+timeline.xctimeline
+playground.xcworkspace
+
+# Misc
+*.zip
+*.tar.gz
